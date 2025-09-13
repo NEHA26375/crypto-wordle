@@ -1,0 +1,14 @@
+[package]
+name = "crypto-wardle"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = "0x82ebe55f9848ec325d512bc5a150217b3c1bddfa9f0c3a80f4e6295f0af9bd3d"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-core.git"
+rev = "aptos-node-v1.8.0"
+subdir = "aptos-move/framework/aptos-framework"
